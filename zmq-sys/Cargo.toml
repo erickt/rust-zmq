@@ -1,6 +1,6 @@
 [package]
 name = "zmq-sys"
-version = "0.12.0"
+version = "0.13.0"
 authors = [
     "a.rottmann@gmx.at",
     "erick.tryzelaar@gmail.com",
@@ -16,11 +16,11 @@ links = "zmq"
 [features]
 
 [dependencies]
-libc = "0.2.15"
+libc = "0.2.25"
 
 [build-dependencies]
 system-deps = "6"
-zeromq-src = "0.3"
+zeromq-src = "0.3.6+4.3.5"
 
 [package.metadata.system-deps]
-libzmq = "4.1"
+libzmq = "4.3.5"
